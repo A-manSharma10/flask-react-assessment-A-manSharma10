@@ -63,3 +63,7 @@ pytest tests/
 - Error handling and loading states
 - Comprehensive test coverage
 - Clean, responsive design
+
+## Task 1 – Comments API
+- Implemented CRUD endpoints for comments using Flask.
+- Added pytest-based automated tests.
